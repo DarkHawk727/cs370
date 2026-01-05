@@ -1,6 +1,6 @@
 # CS 370
 
-A collection of implementations of concepts discussed in [CS 370: Numerical Computation](https://cs.uwaterloo.ca/current/courses/course_descriptions/cDescr/CS370). I tried to code as much of it in pure Python, but if I required extra functionality, I used `numpy`.
+Implementations of topics from the Fall 2025 offering of [CS 370: Numerical Computation](https://cs.uwaterloo.ca/current/courses/course_descriptions/cDescr/CS370). Most code is pure Python; NumPy is used when needed.
 
 ## Table of Contents
 
@@ -20,6 +20,10 @@ A collection of implementations of concepts discussed in [CS 370: Numerical Comp
    4. `runge_kutta.py`: Solves an IVP using the Midpoint Runge-Kutta, RK4, and RK45 methods.
    5. `trapezoidal.py`: Solves an IVP using the Trapezoidal method with fixed-point iteration.
 5. Discrete Fourier Transform
+   1. `discrete_fourier_transform.py`: Computes the DFT of a sequence of data.
+   2. `fast_fourier_transform.py`: Computes the DFT of a sequence using the FFT scheme.
+   3. `inverse_discrete_fourier_transform.py`: Computes the IDFT of a sequence of data.
 6. Numerical Linear Algebra
+   1. `lu_decomposition.py`: Decomposes a matrix into $L$ and $U$ matrices.
 7. Google Page Rank
    1. `page_rank.py`
